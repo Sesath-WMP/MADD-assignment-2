@@ -1,0 +1,24 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserdata/
+*.xcuserstate
+*.xccheckout
+xcshareddata/WorkspaceSettings.xcsettings
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# CocoaPods (not used)
+Pods/
+
+# Carthage (not used)
+Carthage/
+
+# Fastlane (not used)
+fastlane/
+
+# User settings
+*.xcuserdatad/
+.DS_Store

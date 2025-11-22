@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1",
+    "title": "Tech Conference 2023",
+    "description": "Annual technology conference featuring the latest in software development, AI, and cloud computing. Join us for a day of learning and networking with industry experts.",
+    "date": "2023-12-15T09:00:00Z",
+    "category": "Technology",
+    "imageName": "event-tech",
+    "location": {
+      "name": "San Jose Convention Center",
+      "latitude": 37.3297,
+      "longitude": -121.9016
+    }
+  },
+  {
+    "id": "2",
+    "title": "Jazz Night Live",
+    "description": "An evening of smooth jazz with local artists and special guests. Enjoy great music, food, and drinks in a cozy atmosphere.",
+    "date": "2023-11-25T19:30:00Z",
+    "category": "Music",
+    "imageName": "event-jazz",
+    "location": {
+      "name": "Blue Note Jazz Club",
+      "latitude": 37.3347,
+      "longitude": -121.9009
+    }
+  },
+  {
+    "id": "3",
+    "title": "Startup Pitch Competition",
+    "description": "Witness the next big ideas as entrepreneurs pitch their startups to a panel of investors. Prizes include funding and mentorship opportunities.",
+    "date": "2023-12-05T13:00:00Z",
+    "category": "Business",
+    "imageName": "event-startup",
+    "location": {
+      "name": "Innovation Hub",
+      "latitude": 37.3318,
+      "longitude": -121.9012
+    }
+  },
+  {
+    "id": "4",
+    "title": "Yoga in the Park",
+    "description": "Start your weekend with a refreshing yoga session in the park. All levels welcome. Mats provided, but feel free to bring your own.",
+    "date": "2023-11-26T08:00:00Z",
+    "category": "Health",
+    "imageName": "event-yoga",
+    "location": {
+      "name": "Central Park",
+      "latitude": 37.3333,
+      "longitude": -121.9000
+    }
+  },
+  {
+    "id": "5",
+    "title": "Food Truck Festival",
+    "description": "A celebration of local cuisine with over 20 food trucks offering a variety of delicious options. Live music and activities for all ages.",
+    "date": "2023-12-10T11:00:00Z",
+    "category": "Food",
+    "imageName": "event-food",
+    "location": {
+      "name": "Downtown Square",
+      "latitude": 37.3350,
+      "longitude": -121.9030
+    }
+  },
+  {
+    "id": "6",
+    "title": "Art Exhibition Opening",
+    "description": "Join us for the opening night of our latest contemporary art exhibition featuring works from local and international artists.",
+    "date": "2023-12-01T18:00:00Z",
+    "category": "Art",
+    "imageName": "event-art",
+    "location": {
+      "name": "Modern Art Gallery",
+      "latitude": 37.3320,
+      "longitude": -121.8990
+    }
+  }
+]
